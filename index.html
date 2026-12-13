@@ -105,7 +105,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 <div id="prog"></div><div id="cur"></div><div id="dot"></div>
 <nav>
 <a class="logo" href="#top"><i>JG</i>Jojo George</a>
-<ul><li><a href="#flow">How I deliver</a></li><li><a href="#approach">Approach</a></li><li><a href="#stack">Stack</a></li><li><a href="#work">Experience</a></li><li><a href="#project">Project</a></li></ul>
+<ul><li><a href="#flow">How I deliver</a></li><li><a href="#approach">Approach</a></li><li><a href="#stack">Stack</a></li><li><a href="#work">Experience</a></li><li><a href="#project">Project</a></li><li><a href="#certs-sec">Certifications</a></li></ul>
 <a class="btn p mag" href="#contact">Hire me</a>
 </nav>
 
@@ -415,6 +415,30 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .tfi .cta{margin-top:26px}
 .tfi .url{display:block;margin-top:14px;font:13px "JetBrains Mono",monospace;color:var(--mute);overflow-wrap:anywhere}
 .note{font-size:13.5px;color:var(--mute);margin-top:14px}
+.acc{margin-top:18px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px}
+@media(max-width:900px){.acc{grid-template-columns:minmax(0,1fr)}}
+.acc h3{font-size:18px;display:flex;align-items:center;gap:10px}
+.acc h3 small{font:600 12.5px "DM Sans",sans-serif;color:var(--mute)}
+.creds{border-radius:22px;background:var(--card);border:1px solid var(--line);padding:clamp(16px,2.4vw,22px)}
+.cg{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:14px}
+.cr{border-radius:16px;background:#ffffff06;border:1px solid var(--line);padding:12px 14px;display:grid;grid-template-columns:88px minmax(0,1.6fr) minmax(0,1fr);gap:8px 14px;align-items:center}
+@media(max-width:700px){.cr{grid-template-columns:minmax(0,1fr)}}
+.cf code{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr .rl{justify-self:start;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:800;background:#5ce0b81f;color:var(--m);border:1px solid #5ce0b855}
+.cr:nth-child(2) .rl{background:#ff6b4a1a;color:#ffb3a1;border-color:#ff6b4a55}
+.cr:nth-child(3) .rl{background:#a98bff1f;color:#cdbdff;border-color:#a98bff55}
+.cf{display:flex;align-items:center;gap:8px;min-width:0}
+.cf span{font-size:12px;color:var(--mute);width:58px;flex:none}
+.cf code{flex:1;min-width:0;font:13px "JetBrains Mono",monospace;color:var(--ink);overflow-wrap:anywhere;background:#0b1110;border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.cf button{flex:none;min-width:44px;min-height:34px;border-radius:8px;border:1px solid var(--line);background:#ffffff0a;color:var(--ink);font:600 12px "DM Sans",sans-serif;cursor:pointer}
+.cf button:hover{border-color:#5ce0b880}
+.cf button.ok{background:var(--m);color:var(--mi);border-color:var(--m)}
+.mfa{border-radius:22px;padding:clamp(16px,2.4vw,22px);background:linear-gradient(160deg,#ff6b4a1c,var(--card) 60%);border:1px solid #ff6b4a55}
+.mfa .rq{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:#ff6b4a;color:#1a0803;font-size:12px;font-weight:800;margin-left:auto}
+.mfa p{color:var(--mute);font-size:14.5px;margin:10px 0 0}
+.mfa ol{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:m}
+.mfa li{display:flex;gap:10px;font-size:14.5px;line-height:1.4;counter-increment:m}
+.mfa li::before{content:counter(m);flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:#ff6b4a26;color:#ffb3a1;font:700 12px "JetBrains Mono",monospace}
 </style>
 <section id="project" class="band"><div class="wrap">
 <span class="kick">Featured project</span>
@@ -435,29 +459,72 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 <span class="url">taskflow-project-2.onrender.com</span>
 </div>
 </a>
+<div class="acc rv">
+<div class="creds">
+<h3>Demo access <small>sign in with any role</small></h3>
+<div class="cg" id="cg"></div>
+</div>
+<div class="mfa">
+<h3><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="#ff6b4a" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#ff6b4a" stroke-width="2" stroke-linecap="round"/></svg>MFA <span class="rq">Required</span></h3>
+<p>The app uses multi-factor authentication. You need a mobile authenticator app (such as Google or Microsoft Authenticator). Setup is one-time only.</p>
+<ol><li>Sign in with a demo account.</li><li>Scan the QR code with your authenticator app.</li><li>Enter the 6-digit code to finish.</li></ol>
+</div>
+</div>
 <p class="note">The device screens are an illustration, not screenshots. The free Render host may take a few seconds to wake up. Code: <a href="https://github.com/jojogeorge3344" target="_blank" rel="noopener">GitHub ↗</a></p>
 </div></section>
 
 <style>
-.eg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);margin-top:48px}
-@media(max-width:860px){.eg{grid-template-columns:minmax(0,1fr)}}
-.ed{display:grid;gap:12px;align-content:start}
-.ed div{padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
-.ed b{font:700 20px Sora,sans-serif;display:block;letter-spacing:-.02em}.ed span{color:var(--mute)}
-.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media(max-width:560px){.certs{grid-template-columns:minmax(0,1fr)}}
-.certs div{border-radius:16px;padding:14px 16px;font-weight:500;line-height:1.4;display:flex;gap:12px;align-items:flex-start;background:#ffffff06;border:1px solid var(--line);transition:transform .25s,border-color .25s}
-.certs div:hover{transform:translateY(-4px);border-color:#5ce0b866}
-.certs svg{flex:none;width:20px;height:20px;margin-top:2px}
-.certs small{display:block;color:var(--mute);margin-top:3px;font-size:14px}
+.edl{display:grid;gap:14px;margin-top:44px;position:relative;padding-left:clamp(26px,4vw,48px)}
+.edl::before{content:"";position:absolute;left:clamp(8px,1.6vw,18px);top:10px;bottom:10px;width:2px;background:linear-gradient(var(--m),#ffffff14)}
+.ec{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;padding:22px clamp(18px,2.6vw,28px);border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.ec::before{content:"";position:absolute;left:calc(-1*clamp(26px,4vw,48px) + clamp(8px,1.6vw,18px) - 7px);top:30px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--m)}
+.ec b{font:700 clamp(19px,2vw,23px) Sora,sans-serif;letter-spacing:-.02em;display:block}
+.ec span{color:var(--mute)}
+.ec .yr{font:600 14px "JetBrains Mono",monospace;color:var(--m);white-space:nowrap}
+.ec.now{background:linear-gradient(140deg,#5ce0b81f,var(--card) 55%);border-color:#5ce0b866}
+.ec.now::before{background:var(--m);box-shadow:0 0 0 6px #5ce0b833}
+.ip{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:4px 12px;border-radius:999px;background:#5ce0b81f;color:var(--m);font-size:13px;font-weight:800;border:1px solid #5ce0b855}
+.ip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--m);animation:ping 2s infinite}
+.pg{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:8px}
+.pg .tr{height:10px;border-radius:5px;background:#ffffff10;overflow:hidden}
+.pg .tr i{display:block;height:100%;width:65%;border-radius:5px;background:linear-gradient(90deg,var(--m),#a6f5dc);font-style:normal;transform-origin:0}
+@supports (animation-timeline:view()){.pg .tr i{animation:bw linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}
+.pg em{font:800 15px Sora,sans-serif;font-style:normal;color:var(--m)}
 </style>
 <section id="edu" class="band"><div class="wrap">
-<span class="kick">Education &amp; certifications</span>
-<h2 class="rv">Always learning.</h2>
-<div class="eg">
-<div class="ed rv"><div><b>BSc Computer Science</b><span>Nehru Arts and Science College · 2020</span></div><div><b>Higher Secondary</b><span>Vijayamatha Convent HSS · 2017</span></div></div>
-<div class="certs" id="certs"></div>
+<span class="kick">Education</span>
+<h2 class="rv">Still learning,<br>formally too.</h2>
+<div class="edl">
+<div class="ec now rv"><div><b>Master of Computer Applications (MCA)</b><span>Bharathiar University</span><br><span class="ip">In progress</span></div><span class="yr">Current</span><div class="pg" aria-label="MCA progress: 65 percent"><div class="tr"><i></i></div><em>65%</em></div></div>
+<div class="ec rv"><div><b>BSc Computer Science</b><span>Nehru Arts and Science College</span></div><span class="yr">2020</span></div>
+<div class="ec rv"><div><b>Higher Secondary</b><span>Vijayamatha Convent HSS</span></div><span class="yr">2017</span></div>
 </div>
+</div></section>
+
+<style>
+#certs-sec{background:var(--bg2);border-block:1px solid var(--line)}
+.cft{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.cft button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;color:var(--mute);font:600 14px "DM Sans",sans-serif;cursor:pointer;transition:all .25s}
+.cft button[aria-pressed=true]{background:var(--m);color:var(--mi);border-color:var(--m)}
+.cfg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+@media(max-width:900px){.cfg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cfg{grid-template-columns:minmax(0,1fr)}}
+.cc{position:relative;display:grid;gap:12px;align-content:start;padding:20px;border-radius:20px;background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,opacity .3s}
+.cc:hover{transform:translateY(-6px);border-color:#5ce0b880}
+.cc::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,var(--cc,#5ce0b8)22,transparent 70%);opacity:.5}
+.cc .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cc .md{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--cc) 18%,transparent);border:1px solid color-mix(in srgb,var(--cc) 45%,transparent)}
+.cc .md svg{width:24px;height:24px}
+.cc .tg{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;color:var(--cc);border:1px solid color-mix(in srgb,var(--cc) 45%,transparent);background:color-mix(in srgb,var(--cc) 12%,transparent)}
+.cc b{font:700 16.5px/1.35 Sora,sans-serif;letter-spacing:-.01em}
+.cc small{color:var(--mute);font-size:14px}
+.cc[hidden]{display:none}
+</style>
+<section id="certs-sec" class="band"><div class="wrap">
+<span class="kick">Certifications</span>
+<h2 class="rv">Certified, and<br>keeping current.</h2>
+<div class="cft" id="cft" role="group" aria-label="Filter certifications"></div>
+<div class="cfg" id="cfg"></div>
 </div></section>
 
 <style>
@@ -484,7 +551,6 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .rinfo .cta{margin-top:20px}
 .rmsg{min-height:1.4em;font-size:15px}
 .own{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.own[hidden]{display:none}
 .own span{color:var(--mute);font-size:14px}
 #rv{position:fixed;inset:0;z-index:95;background:#050707f2;display:flex;flex-direction:column}
 #rv[hidden]{display:none}
@@ -517,7 +583,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 <p id="rsMeta">PDF · 2 pages</p>
 <div class="cta"><button class="btn mag" id="rsView" type="button">Preview</button><button class="btn p mag" id="rsDl" type="button">Download PDF ↓</button></div>
 <p class="rmsg" id="rsMsg" role="status"></p>
-<div class="own" id="own" hidden><label class="btn" for="rsFile" style="cursor:pointer">Upload new resume (PDF)</label><input type="file" id="rsFile" accept="application/pdf,.pdf" hidden><span>Only you see this — it appears only for the owner's signed-in account.</span></div>
+
 </div>
 </div>
 
@@ -636,8 +702,13 @@ $('jobs').innerHTML=jobs.map(j=>`<article class="job rv${j.now?' now':''}"><div 
 const sp=$('spot');if(rm){sp.classList.add('run')}else{const sio=new IntersectionObserver(e=>{if(e[0].isIntersecting){sp.classList.add('run');sio.disconnect()}},{threshold:.4});sio.observe(sp)}}
 
 /* certs */
-const certs=[['AI for Developers with GitHub Copilot, Cursor AI & ChatGPT'],['.NET 7 Web API — Clean Architecture Full Guide'],['Build an e-commerce store with .NET, React & Redux'],['AZ-900 Microsoft Azure Fundamentals'],['SharePoint 2019 Administration — Zero to Hero'],['SharePoint — Complete Guide to SharePoint Online'],['.NET Full Stack Developer','EazyLearn · Jan–May 2021'],['Android App Development','Nehru Group · Jan–Mar 2019'],['ICCISIT','Nehru Group · Jan–Apr 2018']];
-$('certs').innerHTML=certs.map(c=>`<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#5ce0b822" stroke="#5ce0b8" stroke-width="1.6"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#5ce0b8" stroke-width="2" stroke-linecap="round"/></svg><span>${esc(c[0])}${c[1]?`<small>${esc(c[1])}</small>`:''}</span></div>`).join('');
+const certs=[['AI for Developers with GitHub Copilot, Cursor AI & ChatGPT','AI',''],['.NET 7 Web API — Clean Architecture Full Guide','.NET',''],['Build an e-commerce store with .NET, React & Redux','.NET',''],['AZ-900 Microsoft Azure Fundamentals','Cloud',''],['SharePoint 2019 Administration — Zero to Hero','SharePoint',''],['SharePoint — Complete Guide to SharePoint Online','SharePoint',''],['.NET Full Stack Developer','.NET','EazyLearn · Jan–May 2021'],['Android App Development','Mobile','Nehru Group · Jan–Mar 2019'],['ICCISIT','Foundation','Nehru Group · Jan–Apr 2018']];
+const ccol={AI:'#5ce0b8','.NET':'#a98bff',Cloud:'#4aa8ff',SharePoint:'#ff9b6a',Mobile:'#ffd166',Foundation:'#cfd6d2'};
+const medal=c=>`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6" fill="none" stroke="${c}" stroke-width="2"/><path d="M8.5 13.5L7 22l5-2.5 5 2.5-1.5-8.5" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 9l1.8 1.8L14.8 7.5" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round"/></svg>`;
+$('cfg').innerHTML=certs.map(c=>`<div class="cc rv" data-k="${esc(c[1])}" style="--cc:${ccol[c[1]]}"><div class="top"><span class="md">${medal(ccol[c[1]])}</span><span class="tg">${esc(c[1])}</span></div><b>${esc(c[0])}</b>${c[2]?`<small>${esc(c[2])}</small>`:''}</div>`).join('');
+const cats=['All',...new Set(certs.map(c=>c[1]))];
+$('cft').innerHTML=cats.map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-k="${esc(c)}">${esc(c)}${c==='All'?` · ${certs.length}`:''}</button>`).join('');
+$('cft').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('cft').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const k=b.dataset.k;document.querySelectorAll('#cfg .cc').forEach(cd=>{cd.hidden=!(k==='All'||cd.dataset.k===k)})});
 
 /* hero particle network */
 const cv=$('bg'),cx=cv.getContext('2d');let W=0,H=0,P=[],heroVis=true;const mouse={x:-9e3,y:-9e3};
@@ -937,6 +1008,10 @@ if(rm){k=3;tick()}else{tick();setInterval(tick,1100)}}
 {const t=new Date(),st=new Date(2021,0,1);let mo=(t.getFullYear()-st.getFullYear())*12+t.getMonth()-st.getMonth();if(t.getDate()<st.getDate())mo--;
 const y=Math.floor(mo/12),m=mo%12,e=$('exp');e.dataset.n=y;e.dataset.s=m?`y ${m}m`:' yrs';e.textContent=y+e.dataset.s;
 const w=['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen'];$('expw').textContent=(w[y]||y)+(m?'+':'')}
+/* TaskFlow demo credentials */
+{const acc=[['Admin','admin@taskflow.com','123456'],['Manager','manager@taskflow.com','123456'],['Employee','employee@taskflow.com','123456']];
+$('cg').innerHTML=acc.map(a=>`<div class="cr"><span class="rl">${esc(a[0])}</span><div class="cf"><span>Username</span><code>${esc(a[1])}</code><button type="button" data-c="${esc(a[1])}" aria-label="Copy ${esc(a[0])} username">Copy</button></div><div class="cf"><span>Password</span><code>${esc(a[2])}</code><button type="button" data-c="${esc(a[2])}" aria-label="Copy ${esc(a[0])} password">Copy</button></div></div>`).join('');
+$('cg').addEventListener('click',async e=>{const b=e.target.closest('button[data-c]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='✓';b.classList.add('ok')}catch(err){const c=b.previousElementSibling;const rg=document.createRange();rg.selectNodeContents(c);const sl=getSelection();sl.removeAllRanges();sl.addRange(rg);b.textContent='Selected'}setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1600)})}
 /* counters */
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||rm)return;const el=e.target,to=+el.dataset.n,s=el.dataset.s;cio.unobserve(el);let t0=null;const f=t=>{t0??=t;const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(to*(1-(1-k)**3))+s;if(k<1)requestAnimationFrame(f)};gone?requestAnimationFrame(f):onGo(()=>setTimeout(()=>requestAnimationFrame(f),400))}),{threshold:.6});
 document.querySelectorAll('[data-n]').forEach(el=>cio.observe(el));
@@ -971,33 +1046,7 @@ if(!dl){native();return}
 try{const blob=await (await fetch(R.pdf)).blob();await dl.save({filename:R.name,data:blob});msg('Resume downloaded ✓')}
 catch(e){const c=e&&e.code;if(c==='declined')msg('Download cancelled.');else if(c==='rate_limited')msg('A download is already waiting — try again in a moment.');else if(c==='host_unavailable')msg('This app can\'t save files — open the portfolio in a browser to download.');else native()}};
 $('rsDl').addEventListener('click',download);$('rvDl').addEventListener('click',download);
-(async()=>{
-const db=await use('db');
-if(db){try{const snap=await db.doc('resume/current').get();if(snap.exists){const d=snap.data();if(d&&typeof d.pdf==='string'&&Array.isArray(d.pages)&&d.pages.length){const b=id=>'/_blob/'+encodeURIComponent(String(id));R={pdf:b(d.pdf),pages:d.pages.map(b),thumb:b(d.thumb||d.pages[0]),name:typeof d.name==='string'&&d.name.toLowerCase().endsWith('.pdf')?d.name:fileName,updated:+d.updated||0};show()}}}catch(e){}}
-const assets=await use('assets');
-if(!assets||!db)return;
-$('own').hidden=false;
-const loadJs=src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)});
-$('rsFile').addEventListener('change',async e=>{
-const f=e.target.files[0];e.target.value='';if(!f)return;
-if(!/\.pdf$/i.test(f.name)&&f.type!=='application/pdf'){msg('Please choose a PDF file.');return}
-try{
-msg('Reading the PDF…');
-if(!window.pdfjsLib){await loadJs('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js');await loadJs('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js')}
-const doc=await pdfjsLib.getDocument({data:new Uint8Array(await f.arrayBuffer())}).promise;
-const render=async(n,w)=>{const pg=await doc.getPage(n),v0=pg.getViewport({scale:1}),v=pg.getViewport({scale:w/v0.width}),c=document.createElement('canvas');c.width=v.width;c.height=v.height;const cx=c.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,c.width,c.height);await pg.render({canvasContext:cx,viewport:v}).promise;return new Promise(r=>c.toBlob(r,'image/jpeg',.85))};
-const ids=[];
-for(let i=1;i<=Math.min(doc.numPages,10);i++){msg(`Making preview of page ${i} of ${doc.numPages}…`);ids.push((await assets.upload(await render(i,1000))).id)}
-const thumb=(await assets.upload(await render(1,420))).id;
-msg('Uploading the PDF…');
-const pdf=(await assets.upload(new File([f],f.name,{type:'application/pdf'}))).id;
-await db.doc('resume/current').set({pdf,pages:ids,thumb,name:f.name.replace(/[^\w.\- ]+/g,'_'),updated:Date.now()});
-const b=id=>'/_blob/'+encodeURIComponent(id);
-R={pdf:b(pdf),pages:ids.map(b),thumb:b(thumb),name:f.name.replace(/[^\w.\- ]+/g,'_'),updated:Date.now()};show();
-msg('New resume is live ✓ Everyone signed in sees it now.');
-}catch(err){msg('Upload failed: '+((err&&err.message)||'please try again')+'.')}
-});
-})();
+
 }
 /* copy email */
 const cp=$('cp'),cpl=$('cpl');
